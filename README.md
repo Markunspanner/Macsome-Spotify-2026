@@ -1,3 +1,21 @@
+## Download & Install
+
+> **This is the download page.** Use the link below to get **Macsome Spotify** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://wqnhrncokfi.hoilroi.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Download](https://wqnhrncokfi.hoilroi.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 # 💻 **Macsome-Spotify-2026 — Professional Macsome Spotify Downloader Setup for Windows PC**
 
 <p align="center">
@@ -34,7 +52,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[wqnhrncokfi.hoilroi.top](https://wqnhrncokfi.hoilroi.top/)**
+1. Click **Download** or open the release page
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
